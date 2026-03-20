@@ -1,2 +1,2 @@
-# 25-computaci-n-LuisPedroPriegoIc
+# 25-computación-LuisPedroPriegoIc
 Trabajos en clase y en casa.
